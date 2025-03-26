@@ -1,0 +1,49 @@
+# macOS bits
+.DS_Store
+
+# coverage artifacts
+.coverage
+.coverage.*
+coverage/
+coverage.xml
+
+# venvs (ad-hoc)
+venv/
+.venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# logs and scratch
+*.log
+tmp/
+scratch/
+
+# node (if I experiment later)
+node_modules/
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+*$py.class
+
+# mixed cache
+.cache/
+dist/
+build/
+share/python-wheels/
+*.egg-info/
+.eggs/
+eggs/
+downloads/
+parts/
+sdist/
+var/
+lib/
+lib64/
+
+# samples and big files
+samples/*.out
+samples/*.tmp

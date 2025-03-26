@@ -1,0 +1,15 @@
+[project]
+name = "pdfmerger"
+version = "0.1.0"
+description = "Tiny CLI to merge PDFs"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "patrick", email = "HawleyJamie92@hotmail.com"}]
+
+[project.scripts]
+pdfmerge = "pdfmerger.cli:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
