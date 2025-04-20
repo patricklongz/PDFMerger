@@ -3,6 +3,9 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Iterable
 
+class MergeError(Exception):
+  pass
+
 
 def _coerce_paths(inputs: Iterable[str | Path]) -> list[Path]:
   paths: list[Path] = []
@@ -19,7 +22,7 @@ def _coerce_paths(inputs: Iterable[str | Path]) -> list[Path]:
   # Filter only pdfs
   pdfs = [p for p in paths if p.suffix.lower() == ".pdf"]
   if not pdfs:
-    raise ValueError("No PDF files provided")
+    raise MergeError("No PDF files provided")
   return pdfs
 
 
@@ -42,4 +45,3 @@ def merge_pdfs(output: str | Path, inputs: Iterable[str | Path]) -> Path:
   content += [f"- {p}\n" for p in pdfs]
   out_path.write_text("".join(content), encoding="utf-8")
   return out_path
-
